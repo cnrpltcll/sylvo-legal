@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sylvo Support — Sylvo</title>
+<meta name="description" content="Sylvo is made by one person. Write to me and a real person answers, usually within a few days." />
+<meta name="color-scheme" content="dark light" />
+<style>
+  :root {
+    color-scheme: dark light;
+    --bg: #0B1410;
+    --surface: #14241C;
+    --border: #2E4A3A;
+    --text: #EAF4ED;
+    --muted: #8FA89A;
+    --accent: #7BE0A8;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #F6FAF7;
+      --surface: #FFFFFF;
+      --border: #D6E4DB;
+      --text: #12211A;
+      --muted: #5A6E62;
+      --accent: #1E8A57;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 32px 20px 64px;
+    background: var(--bg);
+    color: var(--text);
+    /* Sistem yazı tipi bilinçli: gömülü font olmadan her cihazda okunur ve
+       sayfa tek dosya kalır. */
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+      "Helvetica Neue", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 44rem; margin: 0 auto; }
+  header { border-bottom: 1px solid var(--border); padding-bottom: 22px; margin-bottom: 8px; }
+  .brand {
+    display: inline-block;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    font-size: 12px;
+    color: var(--accent);
+    margin-bottom: 10px;
+  }
+  h1 { font-size: 1.85rem; line-height: 1.25; margin: 0 0 10px; }
+  h2 { font-size: 1.12rem; line-height: 1.4; margin: 34px 0 8px; }
+  p { margin: 0 0 14px; }
+  .updated { color: var(--muted); font-size: 0.9rem; margin: 0; }
+  .intro { color: var(--muted); font-size: 1.05rem; margin: 22px 0 6px; }
+  nav { margin: 14px 0 0; font-size: 0.95rem; }
+  nav a { color: var(--accent); text-decoration: none; }
+  nav a:hover { text-decoration: underline; }
+  nav [aria-current] { color: var(--muted); }
+  .sep { color: var(--border); margin: 0 8px; }
+  footer {
+    margin-top: 48px;
+    padding-top: 22px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="brand">Sylvo</span>
+      <h1>Sylvo Support</h1>
+      <p class="updated">Last updated: <time datetime="2026-08-04">August 4, 2026</time></p>
+    <nav><a href="privacy.html">Privacy</a><span class="sep">·</span><a href="terms.html">Terms</a><span class="sep">·</span><span aria-current="page">Support</span></nav>
+    </header>
+
+      <p class="intro">Sylvo is made by one person. Write to me and a real person answers, usually within a few days.</p>
+
+      <h2>Get in touch</h2>
+      <p>Email: canerpolat.cnrplt@gmail.com</p>
+      <p>It helps if you mention your device model and iOS version. If something looks wrong on screen, add a screenshot.</p>
+
+      <h2>Where is my data, and how do I back it up?</h2>
+      <p>Your garden lives only on your device. There is no account and no server copy, which is why exporting is worth doing from time to time: Profile › Data › Export the garden. The file can be imported again from the same screen, on this device or a new one.</p>
+
+      <h2>I paid but Premium is not active</h2>
+      <p>Open Profile › Membership and tap “Restore purchases”. This re-checks the App Store account currently signed in on the device. If the purchase was made with a different Apple Account, sign in with that one first.</p>
+
+      <h2>How do I change or turn off the reminder?</h2>
+      <p>Profile › Reminder. The evening reminder can be switched off entirely, or moved to any hour between 18:00 and 23:00. Reminders are scheduled on the device, so they keep working with no connection.</p>
+
+      <h2>Why can I not find a certain plant?</h2>
+      <p>Some species only appear in their own season, and the catalogue holds more species than a year has days. The herbarium is meant to fill up slowly rather than be finished in one pass. A locked card in the Herbarium shows the silhouette of what is still missing.</p>
+
+      <h2>Managing a subscription</h2>
+      <p>Subscriptions are managed in your App Store account settings, not inside Sylvo. Refunds are handled by Apple through its own support pages; as the developer I cannot issue them.</p>
+
+      <h2>Privacy and terms</h2>
+      <p>The privacy policy explains exactly what stays on your device and what the store processes. The terms of use cover subscriptions, refunds and the limits of what a mood journal is. Both are linked at the top of this page.</p>
+
+    <footer>
+      <p>
+        Sylvo — made by Caner Polat in Türkiye ·
+        <a href="mailto:canerpolat.cnrplt@gmail.com">canerpolat.cnrplt@gmail.com</a>
+      </p>
+    </footer>
+  </main>
+</body>
+</html>
